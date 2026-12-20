@@ -40,3 +40,5 @@ The owner subsequently requested more breathing room at the marker/routing clip'
 - Appearance: `_sass/layout/_personal.scss`.
 - Regression check: `bundle exec ruby tests/publication_status_test.rb`.
 - Build: `bundle exec jekyll build`.
+
+On December 20, 2026, the owner reported that HeatFuse had been accepted. It moved from Manuscripts under submission to Journal papers with `status: accepted`, displaying `Accepted` and the broad `IEEE Trans.` venue label; no publication date or DOI is shown until one is supplied. The owner also added "DualRepNet: Evidence-Guided Hierarchical Learning for Event-Based Tiny Object Detection" as a manuscript in preparation, with the venue displayed as `IEEE Trans.` (the exact target journal is intentionally not shown). Its author list was not supplied, so none is displayed.

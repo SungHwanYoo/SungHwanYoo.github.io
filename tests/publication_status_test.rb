@@ -56,6 +56,16 @@ class PublicationStatusTest < Minitest::Test
       ---
       Manuscript in preparation.
     DOCUMENT
+    File.write(File.join(@temporary, '_publications/accepted.md'), <<~DOCUMENT)
+      ---
+      layout: single
+      title: Accepted manuscript fixture
+      status: accepted
+      venue: Accepted Journal
+      date: 2026-12-01
+      ---
+      Accepted for publication.
+    DOCUMENT
     File.write(File.join(@temporary, 'index.html'), <<~DOCUMENT)
       ---
       layout: archive
@@ -132,5 +142,18 @@ class PublicationStatusTest < Minitest::Test
       assert_operator html.index('English paper title fixture'), :<, html.index('Published in <i>Example Conference</i>')
       refute_includes html, 'Descriptive English translation'
     end
+  end
+
+  def test_accepted_never_claims_publication_or_review
+    archive = File.read(File.join(@temporary, '_site/index.html'))
+    detail = File.read(File.join(@temporary, '_site/publications/accepted.html'))
+    [archive, detail].each do |html|
+      assert_includes html, '<span class="status-label">Accepted</span> <i>Accepted Journal</i>'
+      refute_includes html, 'Published in <i>Accepted Journal</i>'
+    end
+    refute_includes detail, 'Major revision'
+    refute_includes detail, 'Submitted to'
+    refute_includes detail, 'itemprop="datePublished"'
+    refute_includes detail, 'property="article:published_time"'
   end
 end

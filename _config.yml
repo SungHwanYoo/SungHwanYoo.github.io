@@ -36,6 +36,8 @@ publication_category:
     title: 'Journal papers'
   manuscripts:
     title: 'Manuscripts under submission'
+  preparation:
+    title: 'Manuscripts in preparation'
   conferences:
     title: 'Conference papers'
 

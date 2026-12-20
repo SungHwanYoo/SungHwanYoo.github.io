@@ -1,9 +1,8 @@
 ---
 title: "HeatFuse: Heat-Conduction-Based Spectral Decomposition and Cross-Band Modulation for Infrared–Visible Image Fusion"
 collection: "publications"
-category: "manuscripts"
-status: "submitted"
-review_status: "major-revision"
+category: "journals"
+status: "accepted"
 venue: "IEEE Trans."
 permalink: "/publications/heatfuse/"
 share: false
