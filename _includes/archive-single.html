@@ -47,13 +47,13 @@
         {% if post.status == 'in-preparation' %}
           <p class="publication__venue"><span class="status-label">In preparation</span>{% if post.venue %} · <i>{{ post.venue_display | default: post.venue | escape }}</i>{% endif %}</p>
         {% elsif post.status == 'accepted' %}
-          <p class="publication__venue"><span class="status-label">Accepted</span> <i>{{ post.venue_display | default: post.venue | escape }}</i></p>
+          <p class="publication__venue"><span class="status-label">Accepted</span> <i>{{ post.venue_display | default: post.venue | escape }}</i>{% if post.journal_metrics %} <span class="journal-metric">{{ post.journal_metrics | escape }}</span>{% endif %}</p>
         {% elsif post.status == 'submitted' %}
           <p class="publication__venue"><span class="status-label">{% if post.review_status == 'major-revision' %}Major revision{% elsif post.review_status == 'under-review' %}Under review{% else %}Under submission{% endif %}</span>{% unless post.review_status == 'under-review' or post.review_status == 'major-revision' %} Submitted to{% endunless %} <i>{{ post.venue_display | default: post.venue | escape }}</i></p>
         {% elsif post.collection == 'teaching' %}
           <p> {{ post.type }}, <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif post.collection == 'publications' %}
-          <p>Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }} </p>
+          <p>Published in <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}{% if post.journal_metrics %} <span class="journal-metric">{{ post.journal_metrics | escape }}</span>{% endif %}</p>
         {% elsif post.date %}
          <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ post.date | default: "1900-01-01" | date_to_xmlschema }}">{{ post.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
         {% endif %}

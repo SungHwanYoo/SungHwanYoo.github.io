@@ -4,6 +4,7 @@ collection: "publications"
 category: "journals"
 status: "accepted"
 venue: "IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)"
+journal_metrics: "IF 10.8 · Q1"
 permalink: "/publications/heatfuse/"
 share: false
 comments: false
