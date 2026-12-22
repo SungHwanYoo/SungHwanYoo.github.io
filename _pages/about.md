@@ -41,21 +41,6 @@ My research interests include **infrared–visible image fusion (IVIF)** and **i
   </figure>
 </section>
 
-<section class="deblurring-section" aria-labelledby="deblurring-heading">
-  <h2 id="deblurring-heading">Two-stage image deblurring</h2>
-  <p>Image deblurring recovers a sharper image from a blurred observation. Here, the first stage produces an initial restoration, which the second stage refines.</p>
-
-  <p>The example below shows this progression on a blurred sign. Compare the dog's outline and the leash from the input to the final result.</p>
-
-  <figure class="deblurring-demo">
-    <video width="960" height="720" autoplay muted loop playsinline controls preload="metadata" poster="{{ '/assets/media/deblurring-owner-figure-poster.png' | relative_url }}" aria-label="Animation of a blurred dog-and-person sign changing from input to Stage 1 and the final Stage 2 result">
-      <source src="{{ '/assets/media/deblurring-owner-figure-demo.webm' | relative_url }}" type="video/webm">
-      <source src="{{ '/assets/media/deblurring-owner-figure-demo.mp4' | relative_url }}" type="video/mp4">
-      <img src="{{ '/assets/media/deblurring-owner-figure-poster.png' | relative_url }}" alt="The two-stage deblurring pipeline above a restored dog, its leash, and the person holding it." width="960" height="720">
-    </video>
-  </figure>
-</section>
-
 <section class="uav-section" aria-labelledby="uav-heading">
   <h2 id="uav-heading">Event-based UAV detection</h2>
   <p>An event camera records only brightness changes, so each pixel fires asynchronously with microsecond timing. A small drone appears as a thin trail of events in space and time, surrounded by events from background motion and sensor noise.</p>
@@ -67,6 +52,21 @@ My research interests include **infrared–visible image fusion (IVIF)** and **i
       <source src="{{ '/assets/media/uav-event-demo.webm' | relative_url }}?v=20261222-2" type="video/webm">
       <source src="{{ '/assets/media/uav-event-demo.mp4' | relative_url }}?v=20261222-2" type="video/mp4">
       <img src="{{ '/assets/media/uav-event-demo-poster.png' | relative_url }}?v=20261222-2" alt="Left, a cloud of events in x, y and time, colored red (ON) and blue (OFF) by polarity; right, the drone trajectory picked out by the detector in teal." width="1280" height="720">
+    </video>
+  </figure>
+</section>
+
+<section class="deblurring-section" aria-labelledby="deblurring-heading">
+  <h2 id="deblurring-heading">Two-stage image deblurring</h2>
+  <p>Image deblurring recovers a sharper image from a blurred observation. Here, the first stage produces an initial restoration, which the second stage refines.</p>
+
+  <p>The example below shows this progression on a blurred sign. Compare the dog's outline and the leash from the input to the final result.</p>
+
+  <figure class="deblurring-demo">
+    <video width="960" height="720" autoplay muted loop playsinline controls preload="metadata" poster="{{ '/assets/media/deblurring-owner-figure-poster.png' | relative_url }}" aria-label="Animation of a blurred dog-and-person sign changing from input to Stage 1 and the final Stage 2 result">
+      <source src="{{ '/assets/media/deblurring-owner-figure-demo.webm' | relative_url }}" type="video/webm">
+      <source src="{{ '/assets/media/deblurring-owner-figure-demo.mp4' | relative_url }}" type="video/mp4">
+      <img src="{{ '/assets/media/deblurring-owner-figure-poster.png' | relative_url }}" alt="The two-stage deblurring pipeline above a restored dog, its leash, and the person holding it." width="960" height="720">
     </video>
   </figure>
 </section>
