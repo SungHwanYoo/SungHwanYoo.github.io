@@ -55,3 +55,18 @@ My research interests include **infrared–visible image fusion (IVIF)** and **i
     </video>
   </figure>
 </section>
+
+<section class="uav-section" aria-labelledby="uav-heading">
+  <h2 id="uav-heading">Event-based UAV detection</h2>
+  <p>An event camera records only brightness changes, so each pixel fires asynchronously with microsecond timing. A small drone appears as a thin trail of events in space and time, surrounded by events from background motion and sensor noise.</p>
+
+  <p>The examples below plot two scenes, eight seconds each, in x–y–time. In both, the detector keeps the drone's trajectory and suppresses the surrounding clutter, including a bright streak in the first scene and dense background events in the second.</p>
+
+  <figure class="uav-demo">
+    <video width="1280" height="720" autoplay muted loop playsinline controls preload="metadata" poster="{{ '/assets/media/uav-event-demo-poster.png' | relative_url }}" aria-label="Animation of two event streams in x, y and time, with the detector keeping only the events that belong to each drone trajectory">
+      <source src="{{ '/assets/media/uav-event-demo.webm' | relative_url }}" type="video/webm">
+      <source src="{{ '/assets/media/uav-event-demo.mp4' | relative_url }}" type="video/mp4">
+      <img src="{{ '/assets/media/uav-event-demo-poster.png' | relative_url }}" alt="Left, a cloud of events in x, y and time, colored red (ON) and blue (OFF) by polarity; right, the drone trajectory picked out by the detector in teal." width="1280" height="720">
+    </video>
+  </figure>
+</section>
