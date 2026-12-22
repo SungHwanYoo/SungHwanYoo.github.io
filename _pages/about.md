@@ -3,7 +3,7 @@ permalink: /
 title: "Sunghwan Yoo"
 author_profile: true
 classes: personal-home
-excerpt: "Sunghwan Yoo researches infrared–visible image fusion (IVIF) and image deblurring at CVIP Lab, Gachon University."
+excerpt: "Sunghwan Yoo researches infrared–visible image fusion (IVIF), image deblurring, and event-based drone detection at CVIP Lab, Gachon University."
 redirect_from:
   - /about/
   - /about.html
@@ -18,7 +18,7 @@ I received my **B.S. degree** from the School of Computing at Gachon University,
 
 I am currently a master's student in the **School of Computing** at Gachon University and a member of the [Computer Vision and Image Processing Laboratory (CVIP Lab)](https://sites.google.com/site/gachoncvip).
 
-My research interests include **infrared–visible image fusion (IVIF)** and **image restoration**.
+My research interests include **infrared–visible image fusion (IVIF)**, **image restoration**, and **event-based vision for anti-UAV**, detecting small drones with event cameras.
 
 <div class="profile-actions">
   <a class="profile-button" href="{{ '/publications/' | relative_url }}">Publications <span aria-hidden="true">↗</span></a>
