@@ -24,6 +24,7 @@ repository: "SungHwanYoo/SungHwanYoo.github.io"
 author:
   avatar: "user-portrait.png"
   name: "Sunghwan Yoo"
+  name_ko: "유성환"
   bio: "M.S. Student · CVIP Lab<br>Image fusion & restoration"
   location: "South Korea"
   employer: "Gachon University"

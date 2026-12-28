@@ -54,6 +54,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--personal-accent
 .author__avatar { width: auto; }
 .author__avatar img { width: 150px; height: 207px; max-width: 150px; padding: 0; border: 1px solid var(--global-border-color); border-radius: 14px; object-fit: cover; }
 .sidebar .author__name { font-size: 1.25rem; letter-spacing: -.025em; }
+.author__name-ko { font-size: .8em; font-weight: 500; color: var(--global-text-color-light); letter-spacing: 0; margin-left: .2rem; }
 .sidebar .author__bio { font-size: .85rem; line-height: 1.65; color: var(--global-text-color-light); }
 .author__urls a, .author__urls li { font-size: .82rem; }
 .author__urls li { margin-bottom: .3rem; }

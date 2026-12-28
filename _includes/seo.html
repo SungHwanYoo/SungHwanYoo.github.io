@@ -6,8 +6,12 @@
 {% endif %}
 {% assign seo_url = seo_url | default: site.github.url %}
 
-{% if page.title %}
+{% if page.seo_title %}
+  {% assign seo_title = page.seo_title %}
+{% elsif page.title and page.title != site.title %}
   {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
+{% elsif page.title %}
+  {% assign seo_title = page.title %}
 {% endif %}
 
 {% if seo_title %}
@@ -86,7 +90,7 @@
   <link rel="next" href="{{ paginator.next_page_path | prepend: seo_url }}">
 {% endif %}
 
-{% if site.social %}
+{% if site.social.links %}
   <script type="application/ld+json">
     {
       "@context" : "http://schema.org",
@@ -94,6 +98,24 @@
       "name" : "{{ site.social.name | default: site.name }}",
       "url" : {{ seo_url | jsonify }},
       "sameAs" : {{ site.social.links | jsonify }}
+    }
+  </script>
+{% endif %}
+
+{% if page.url == "/" %}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": {{ site.author.name | jsonify }},
+      "alternateName": {{ site.author.name_ko | jsonify }},
+      "url": {{ seo_url | append: "/" | jsonify }},
+      "image": {{ site.author.avatar | prepend: "/images/" | prepend: seo_url | jsonify }},
+      "jobTitle": "M.S. Student",
+      "affiliation": { "@type": "CollegeOrUniversity", "name": "Gachon University", "alternateName": "가천대학교" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Gachon University", "alternateName": "가천대학교" },
+      "knowsAbout": ["Infrared–visible image fusion", "Event-based vision", "Anti-UAV detection", "Image restoration"],
+      "sameAs": [{{ "https://www.linkedin.com/in/" | append: site.author.linkedin | jsonify }}]
     }
   </script>
 {% endif %}
@@ -115,7 +137,7 @@
 <!-- Open Graph protocol data (https://ogp.me/), used by social media -->
 <meta property="og:locale" content="{{ site.locale | default: "en" }}">
 <meta property="og:site_name" content="{{ site.title }}"> 
-<meta property="og:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
+<meta property="og:title" content="{{ page.seo_title | default: page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
 {% if page.date %}
   <meta property="og:type" content="article">
 {% endif %}

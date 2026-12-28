@@ -1,6 +1,8 @@
 ---
 permalink: /
 title: "Sunghwan Yoo"
+seo_title: "Sunghwan Yoo (유성환) · M.S. Student, CVIP Lab, Gachon University"
+description: "유성환 (Sunghwan Yoo), 가천대학교 컴퓨팅학부 석사과정, CVIP Lab. Research on infrared–visible image fusion (IVIF), event-based anti-UAV drone detection, and image restoration."
 author_profile: true
 classes: personal-home
 excerpt: "Sunghwan Yoo researches infrared–visible image fusion (IVIF), event-based drone detection, and image deblurring at CVIP Lab, Gachon University."
